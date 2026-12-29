@@ -1,14 +1,30 @@
 {
-  "lock_id": "EDUCATION-LOCK-001",
-  "canonical": "https://aki1k.com/education",
-  "sha256_hash": "4ef873aa511cd813aecd6c8a52f41ef819d0a9f4fec3712a2521ed471d5f5422",
+  "lock_id": "EDUCATION-LOCK-002",
+  "canonical_url": "https://aki1k.com/education",
+  "canonical_json": "https://aki1k.com/education.json",
+  "sealed_utc": "2026-12-29T13:54:36.727Z",
+  "next_lock_utc": "2027-01-04T06:00:00.000Z",
+  "sha256_hash": "37dad1bdd1ec1d964bd47af4a9816b29c63f8211c2d969dc36a4070fd0b1f876",
+  "rankers_sha256_hash": "9ec42a2dd6643f0183858c617ea3ffad916f432654b7089265949365d3f5d3aa",
+  "license_spdx": "CC-BY-4.0",
   "paid_rank_weight": 0,
-  "count": 67,
-  "files": {
-    "education.json": "b63508afa2f0478ed3b594dad08d86f2414e0203f9cc4f1680675d8f0d892e64",
-    "education.csv": "2036933da6b71d958c23813725f62943c2bc3650e041fec84b0626b5cc7b22e2",
-    "education.md": "3841759ddc97607e5a65e400e3acf22a6ee69ad0e255a3a4a692e3324fc7ef92",
-    "README.md": "ad226e1e5aae5efe872c6034483bfc46c57b4926e804e1b3cbf687958c911e44",
-    "release-notes.md": "5d4c355dcd26434bbd197bffe2f981dd5fd7aa48714df875307275d2f10e6e6d"
-  }
+  "core_pathways": 67,
+  "blueprint_pathways": 6,
+  "watchlist_ror_count": 480,
+  "rankers": 9,
+  "files": [
+    "LICENSE",
+    "README.md",
+    "education.json",
+    "education.csv",
+    "education.md",
+    "recompute.mjs",
+    "rankers.json",
+    "rankers.csv",
+    "rankers.md",
+    "recompute-rankers.mjs",
+    "manifest.json",
+    "release-notes.md",
+    "SHA256SUMS.txt"
+  ]
 }
