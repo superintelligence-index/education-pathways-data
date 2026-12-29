@@ -1,0 +1,14 @@
+{
+  "lock_id": "EDUCATION-LOCK-001",
+  "canonical": "https://aki1k.com/education",
+  "sha256_hash": "4ef873aa511cd813aecd6c8a52f41ef819d0a9f4fec3712a2521ed471d5f5422",
+  "paid_rank_weight": 0,
+  "count": 67,
+  "files": {
+    "education.json": "b63508afa2f0478ed3b594dad08d86f2414e0203f9cc4f1680675d8f0d892e64",
+    "education.csv": "2036933da6b71d958c23813725f62943c2bc3650e041fec84b0626b5cc7b22e2",
+    "education.md": "3841759ddc97607e5a65e400e3acf22a6ee69ad0e255a3a4a692e3324fc7ef92",
+    "README.md": "ad226e1e5aae5efe872c6034483bfc46c57b4926e804e1b3cbf687958c911e44",
+    "release-notes.md": "5d4c355dcd26434bbd197bffe2f981dd5fd7aa48714df875307275d2f10e6e6d"
+  }
+}
